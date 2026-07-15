@@ -1,0 +1,55 @@
+
+*{
+    padding: 0;
+    margin: 0;
+}
+body{
+    background-color: bisque;
+}
+main{
+    display: flex;
+    justify-content: center;
+}
+h1{
+    background-color: darkslategrey;
+    color: white;
+    margin-bottom: 2rem;
+    height: 10vh;
+    text-align: center;
+    line-height: 10vh;
+}
+#buttons{
+    background-color: rgb(33, 2, 68);
+    height: 80vh;
+    width: 20vw;
+    border-radius: 3rem;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    padding: 0.5rem;
+    gap: 1rem;
+}
+#screen{
+    height: 10vh;
+    width: 17vw;
+    background-color: gray;
+    color: white;
+     border-radius: 3rem 3rem 0.5rem 0.5rem;
+     padding: 1rem;
+     text-align: center;
+     line-height: 10vh;
+     font-size: 2rem;
+}
+.button{
+    width: 50px;
+    height: 60px;
+    background-color: aqua;
+    text-align: center;
+    line-height: 60px;
+    font-size: 2rem;
+    border: none;
+    border-radius: 0.5em;
+}
+.button:hover{
+    transform: scale(1.1);
+}
